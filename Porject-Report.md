@@ -1,5 +1,3 @@
-# Porject Report
-
 __Topic: The Trend of Sleep Deprivation in United States and its effects on daily cognitive performance__
 
 __Project Code Name: Sleep Deprivation__
