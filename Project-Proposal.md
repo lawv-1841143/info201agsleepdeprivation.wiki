@@ -1,4 +1,3 @@
-# Project Proposal
 Title: The Trend of Sleep Deprivation in United States and its effects on daily cognitive performance
 
 Project Code Name: Sleep Deprivation
